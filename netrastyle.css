@@ -19,24 +19,25 @@ button{
     border-radius: 8px;
     cursor: pointer;
     font-weight: bold;
+    padding: 12px 20px;
 }
 button:hover{
     background: #1765c3;
 }
 .topbar{
-   min-height: 82px;
-   display: flex;
-   align-items: center;
-   justify-content: space-between;
-   gap: 20px;
-   padding: 15px 4%;
-   background: #111f34;
-   border-bottom: 1px solid #2a3d59;
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 4%;
+    background: #111f34;
+    border-bottom: 1px solid #2a3d59;
 }
 .brand{
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 12px; 
 }
 .brand-logo{
     background: #287ee8;
@@ -49,7 +50,7 @@ button:hover{
 }
 .brand p{
     font-size: 9px;
-    color: #91a8c5;
+    color: #94a3b6;
 }
 nav{
     display: flex;
@@ -62,7 +63,7 @@ nav a{
     font-size: 13px;
 }
 nav a:hover{
-    color: #54a5ff;
+    color: #54a5ff; 
 }
 .header-right{
     display: flex;
@@ -75,29 +76,29 @@ nav a:hover{
     width: 9px;
     height: 9px;
     background: #39d6a0;
-    border-radius: 40%;
+    border-radius: 50%;
 }
 #clock{
-    font-family: monospace;
     color: white;
     margin-left: 10px;
+    font-family: monospace;
 }
 .page{
-    padding: 35px 5%;
+    padding:35px 5%;
 }
-.page p {
+.page p{
     color: #91a8c5;
 }
 .kpi-grid{
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 16px;
     margin-bottom: 30px;
 }
-.kpi-card, .panel{
+.kpi-card,.panel{
     background: #13243a;
-    border: 1px solid #2a3d59;
     border-radius: 12px;
+    border: 1px solid #2a4262;
 }
 .kpi-card{
     padding: 22px;
@@ -122,10 +123,10 @@ nav a:hover{
     font-size: 12px;
 }
 .section-heading{
-    display: flex;
-    align-items: center;
+    display: flex; 
     justify-content: space-between;
-    margin-bottom: 20px;
+    align-items: center;
+    margin-bottom: 20px
 }
 .section-heading h2{
     font-size: 26px;
@@ -135,39 +136,37 @@ nav a:hover{
     color: #91a8c5;
 }
 .live-tag{
-    background: #12382f;
     color: #39d6a0;
-    font-size: 11px;
+    background: #12382f;
     padding: 9px 13px;
     border-radius: 20px;
     font-size: 11px;
     white-space: nowrap;
 }
-.panel {
+.panel{
     padding: 22px;
     margin-bottom: 20px;
-    min-width: 0px;
-
+    min-width: 0;
 }
-.panel-title {
+.panel-title{
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
     margin-bottom: 20px;
 }
-.panel-title h2, .panelh2 {
+.panel-title h2, .panel h2{
     font-size: 17px;
     margin-bottom: 7px;
 }
-.panel-title p {
+.panel-title p{
     color: #91a8c5;
     font-size: 12px;
 }
-#rover-search, metric-heading select{
+#rover-search, metric-header select{
     background: #0b1627;
     border: 1px solid #2a4262;
-    color:white;
+    color: white;
     padding: 10px;
     border-radius: 7px;
 }
@@ -177,29 +176,29 @@ nav a:hover{
 table{
     width: 100%;
     min-width: 850px;
-    border-collapse: collaper;
+    border-collapse: collapse;
 }
-th, td{
-    padding: 14px 12px;
+th,td{
+    padding: 14px;
     border-bottom: 1px solid #2a4262;
-    text-align: left;
     font-size: 12px;
+    text-align: left;
 }
 th{
     color: #91a8c5;
-    font-weight: 10px;
+    font-size: 10px;
     letter-spacing: 1px;
 }
 td{
     color: #dce8f8;
-}   
-tbody tr {
+}
+tbody tr{
     cursor: pointer;
 }
-tbody tr:hover {
+tbody tr:hover{
     background: #1b304b;
 }
-.table-note,metric note {
+.table-note, metric note{
     color: #91a8c5;
     font-size: 12px;
     margin-top: 12px;
